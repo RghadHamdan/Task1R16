@@ -3,7 +3,9 @@
     padding: 0;
     box-sizing: border-box;
 }
-
+body{
+    height: 6000px;
+}
 .container{
     width: 80%;
     margin: auto;
@@ -14,6 +16,8 @@ a{
 }
 .header{
    box-shadow: 0 2px 4px rgba(255, 252, 252, 0.1);
+   position: fixed;
+   width: 100%;
 }
 .header .container{
     display: flex;
@@ -28,11 +32,18 @@ a{
 }
 .nav a{
     color: black;
+    transition-property: color;
+    transition-duration: 2s;
+    transition-delay: .5s;
+}
+.nav a:hover{
+    color: #FB2E86;
 }
 .nav .active{
     color:#FB2E86;
     
 }
+
 .SerchForm form {
     display: flex;
     border: 1px solid rgb(200, 197, 197);
